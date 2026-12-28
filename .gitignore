@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+*.zip
+*.tar.gz
+*.jpeg
+About Pastor Stephen Sako Author.txt
+StephenSakoPix.png

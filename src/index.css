@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --safe-area-inset-top: 0px;
+  --navy: #071a3a;
+  --navy-2: #0b2653;
+  --navy-3: #102f63;
+  --gold: #f5c542;
+  --gold-deep: #d4a017;
+  --cream: #fbf6ea;
+  --cream-2: #f4ead3;
+  --ink: #17233b;
+  --muted: #5b6579;
+  --emerald: #0c6b4f;
+  --emerald-2: #0a553f;
+  --line: #e7dcc2;
+  --surface: #fffdf7;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.gold-rule {
+  background: linear-gradient(90deg, transparent, var(--gold-deep), var(--gold), var(--gold-deep), transparent);
+}
+
+.navy-texture {
+  background:
+    radial-gradient(ellipse 70% 55% at 85% 0%, rgba(245, 197, 66, 0.2), transparent 60%),
+    radial-gradient(ellipse 55% 45% at 0% 100%, rgba(16, 47, 99, 0.9), transparent 65%),
+    linear-gradient(160deg, var(--navy-2) 0%, var(--navy) 55%, #04102a 100%);
+}
+
+.emerald-texture {
+  background:
+    radial-gradient(ellipse 60% 60% at 90% 10%, rgba(245, 197, 66, 0.18), transparent 60%),
+    linear-gradient(150deg, var(--emerald) 0%, var(--emerald-2) 60%, #06392a 100%);
+}
+
+.cover-shadow {
+  box-shadow: 0 24px 48px -16px rgba(4, 16, 42, 0.55), 0 4px 14px rgba(4, 16, 42, 0.35);
+}
+
+.card-shadow {
+  box-shadow: 0 18px 40px -22px rgba(7, 26, 58, 0.35);
+}
+
+.border-gold-soft { border-color: rgba(245, 197, 66, 0.5); }
+.border-gold-strong { border-color: rgba(245, 197, 66, 0.7); }
+.tabs-bar { background: rgba(244, 234, 211, 0.5); }
+.overlay-scrim { background: rgba(7, 26, 58, 0.75); }
+.save-note { background: rgba(12, 107, 79, 0.1); }
+
+.field {
+  border: 1px solid var(--line);
+  background: #fff;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.field:focus {
+  border-color: var(--gold-deep);
+  box-shadow: 0 0 0 4px rgba(245, 197, 66, 0.4);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise {
+  animation: rise 0.55s ease both;
+}
+
+.rise-1 {
+  animation-delay: 0.08s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
